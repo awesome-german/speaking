@@ -113,6 +113,7 @@ Learning to speak German fluently involves much more than just vocabulary and gr
 - [Clozemaster](https://www.clozemaster.com/l/deu-eng) - Context-based learning with audio from native speakers.
 - [LingQ](https://www.lingq.com/en/learn-german-online/) - Reading and listening with pronunciation tools.
 - [Anki with Audio Decks](https://apps.ankiweb.net/) - Spaced repetition with German pronunciation decks.
+- [Beeblio](https://beebl.io/) - Reader that generates German stories and articles matched to your vocabulary level, with tap-for-meaning, audio, and spaced repetition for saved words. Free with daily limits; paid Plus available.
 
 ### Dictionary and Reference Apps
 
